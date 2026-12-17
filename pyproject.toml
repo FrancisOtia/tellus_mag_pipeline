@@ -1,0 +1,24 @@
+[project]
+name = "tellus-mag-pipeline"
+version = "1.0.0"
+description = "Airborne magnetic raster QC, processing, anomaly analysis and mapping (BGS Tellus South West)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "geopandas",
+    "rasterio",
+    "shapely",
+    "pyproj",
+    "scipy",
+    "matplotlib",
+    "reportlab",
+    "tabulate",
+]
+
+[dependency-groups]
+dev = ["pypdf"]
+
+[tool.uv]
+package = false

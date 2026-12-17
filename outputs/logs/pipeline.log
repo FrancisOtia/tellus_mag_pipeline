@@ -1,0 +1,58 @@
+05:25:46 | INFO    | Pipeline start | input=C:\gisprojects\TellusSW_magnetics | steps=['stage', 'qc', 'process', 'analyze', 'maps', 'report']
+05:25:46 | INFO    | === 1/6 Stage raw data : start
+05:25:50 | INFO    | Staged 22 files into C:\gisprojects\tellus_mag_pipeline\tellus_mag_pipeline\data\raw
+05:25:50 | INFO    | === 1/6 Stage raw data : done in 4.1 s
+05:25:50 | INFO    | Found 7 of 7 products in C:\gisprojects\tellus_mag_pipeline\tellus_mag_pipeline\data\raw
+05:25:50 | INFO    | === 2/6 Inspection and raster QC : start
+05:25:50 | INFO    | Inspecting TMI_IGRF (M_TMI_IGRF_DATA.tif)
+05:26:04 | INFO    |   5354x5637 px, cell 34.0191, valid 100.0%, range 0 to 255
+05:26:04 | INFO    | Inspecting RTP_1VD (M_TMI_RTP_1VD_DATA.tif)
+05:26:16 | INFO    |   5354x5637 px, cell 34.0191, valid 100.0%, range 0 to 255
+05:26:16 | INFO    | Inspecting AS (M_TMI_AS_DATA.tif)
+05:26:29 | INFO    |   5354x5637 px, cell 34.0191, valid 100.0%, range 0 to 255
+05:26:29 | INFO    | Inspecting RTP_HGM (M_TMI_RTP_HGM_DATA.tif)
+05:26:42 | INFO    |   5354x5637 px, cell 34.0191, valid 100.0%, range 0 to 255
+05:26:42 | INFO    | Inspecting PSG (M_TMI_PSG_DATA.tif)
+05:26:52 | INFO    |   5354x5637 px, cell 34.0191, valid 100.0%, range 14 to 255
+05:26:52 | INFO    | Inspecting HGPSG (M_TMI_HGPSG_DATA.tif)
+05:27:04 | INFO    |   5354x5637 px, cell 34.0191, valid 100.0%, range 14 to 255
+05:27:04 | INFO    | Inspecting TILT (M_TMI_TILT_DATA.tif)
+05:27:19 | INFO    |   5354x5637 px, cell 34.0191, valid 100.0%, range 0 to 255
+05:27:19 | INFO    | QC complete: 0 PASS, 7 WARN, 0 FAIL products
+05:27:19 | INFO    | === 2/6 Inspection and raster QC : done in 89.2 s
+05:27:19 | INFO    | === 3/6 Clip and reproject : start
+05:27:20 | INFO    | AOI (target CRS) bounds: [145962.9, 20016.9, 211964.2, 67153.2]
+05:27:21 | INFO    | TMI_IGRF: 1941x1387 px -> TMI_IGRF_clip.tif (clipped=True, reprojected=False)
+05:27:23 | INFO    | RTP_1VD: 1941x1387 px -> RTP_1VD_clip.tif (clipped=True, reprojected=False)
+05:27:24 | INFO    | AS: 1941x1387 px -> AS_clip.tif (clipped=True, reprojected=False)
+05:27:25 | INFO    | RTP_HGM: 1941x1387 px -> RTP_HGM_clip.tif (clipped=True, reprojected=False)
+05:27:26 | INFO    | PSG: 1941x1387 px -> PSG_clip.tif (clipped=True, reprojected=False)
+05:27:27 | INFO    | HGPSG: 1941x1387 px -> HGPSG_clip.tif (clipped=True, reprojected=False)
+05:27:29 | INFO    | TILT: 1941x1387 px -> TILT_clip.tif (clipped=True, reprojected=False)
+05:27:29 | INFO    | === 3/6 Clip and reproject : done in 9.2 s
+05:27:29 | INFO    | === 4/6 Analysis and GeoTIFF products : start
+05:27:33 | INFO    | Correlation matrix computed on 400000 common valid pixels
+05:27:34 | INFO    | Anomaly score built from: AS, RTP_HGM, HGPSG, RTP_1VD
+05:27:44 | INFO    | 3 anomaly polygons (>= 0.25 km2) written
+05:27:44 | INFO    | === 4/6 Analysis and GeoTIFF products : done in 15.7 s
+05:27:44 | INFO    | === 5/6 Maps (PNG + PDF) : start
+05:28:13 | INFO    |   map saved: overview_all_products (.png/.pdf)
+05:28:28 | INFO    |   map saved: map_TMI_IGRF (.png/.pdf)
+05:28:34 | INFO    |   map saved: map_RTP_1VD (.png/.pdf)
+05:28:39 | INFO    |   map saved: map_AS (.png/.pdf)
+05:28:43 | INFO    |   map saved: map_RTP_HGM (.png/.pdf)
+05:28:47 | INFO    |   map saved: map_PSG (.png/.pdf)
+05:28:51 | INFO    |   map saved: map_HGPSG (.png/.pdf)
+05:28:54 | INFO    |   map saved: map_TILT (.png/.pdf)
+05:28:57 | INFO    |   map saved: map_TMI_IGRF_shaded (.png/.pdf)
+05:29:01 | INFO    |   map saved: map_anomaly_score (.png/.pdf)
+05:29:06 | INFO    |   map saved: map_anomaly_classes (.png/.pdf)
+05:29:13 | INFO    |   map saved: map_anomaly_interpretation (.png/.pdf)
+05:29:16 | INFO    |   map saved: product_correlation (.png/.pdf)
+05:29:28 | INFO    |   map saved: qc_histograms (.png/.pdf)
+05:29:29 | INFO    | Atlas written: C:\gisprojects\tellus_mag_pipeline\tellus_mag_pipeline\outputs\maps\pdf\Magnetic_Map_Atlas.pdf
+05:29:29 | INFO    | === 5/6 Maps (PNG + PDF) : done in 105.0 s
+05:29:29 | INFO    | === 6/6 QC report : start
+05:29:31 | INFO    | QC report written: C:\gisprojects\tellus_mag_pipeline\tellus_mag_pipeline\outputs\qc\QC_report.pdf
+05:29:31 | INFO    | === 6/6 QC report : done in 2.2 s
+05:29:31 | INFO    | Pipeline finished in 225.3 s. Results are in C:\gisprojects\tellus_mag_pipeline\tellus_mag_pipeline\outputs

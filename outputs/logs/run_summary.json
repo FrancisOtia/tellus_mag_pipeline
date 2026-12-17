@@ -1,0 +1,21 @@
+{
+  "steps": {},
+  "errors": [],
+  "maps": [
+    "overview_all_products",
+    "map_TMI_IGRF",
+    "map_RTP_1VD",
+    "map_AS",
+    "map_RTP_HGM",
+    "map_PSG",
+    "map_HGPSG",
+    "map_TILT",
+    "map_TMI_IGRF_shaded",
+    "map_anomaly_score",
+    "map_anomaly_classes",
+    "map_anomaly_interpretation",
+    "product_correlation",
+    "qc_histograms"
+  ],
+  "seconds": 225.3
+}

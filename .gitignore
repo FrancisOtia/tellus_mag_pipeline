@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+data/raw
+demo_data/
+demo_run/
+.TIF
+.TIFF
+.aux
+.ovr
